@@ -526,7 +526,7 @@
         "url": "https://github.com/cortexobscura",
         "name": "ᴄᴏʀᴛᴇx[ᴏʙꜱᴄᴜʀᴀ]",
         "currency": "USD",
-        "image": "https://avatars.githubusercontent.com/u/97041893?u=f0145f9fbcfbed33bd9ac9652778c3802bbdca24&v=4",
+        "image": "https://avatars.githubusercontent.com/u/97041893?u=738f6a211ec4fa091bc14f6f902481826e78c8f9&v=4",
         "amount": 45,
         "is_public": true
     },
@@ -923,7 +923,7 @@
         "name": "frankdez93",
         "currency": "USD",
         "image": "https://avatars.githubusercontent.com/u/87549420?v=4",
-        "amount": 96,
+        "amount": 99,
         "is_public": true
     },
     {
@@ -1311,6 +1311,15 @@
         "currency": "USD",
         "image": "",
         "amount": 5,
+        "is_public": false
+    },
+    {
+        "login": "hidden-b3ca8c1b2276d69f053d",
+        "url": "https://github.com/louislam/uptime-kuma",
+        "name": "Guest",
+        "currency": "USD",
+        "image": "",
+        "amount": 25,
         "is_public": false
     },
     {
@@ -2048,7 +2057,7 @@
         "name": "lunarstrider",
         "currency": "USD",
         "image": "https://avatars.githubusercontent.com/u/170826667?u=cd7ba22c64a0c420d6bbca3d537e2d50c1738461&v=4",
-        "amount": 45.87,
+        "amount": 48.87,
         "is_public": true
     },
     {
