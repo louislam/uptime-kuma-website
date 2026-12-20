@@ -3537,6 +3537,15 @@
         "is_public": true
     },
     {
+        "login": "Xameon42",
+        "url": "https://github.com/Xameon42",
+        "name": "Xameon42",
+        "currency": "USD",
+        "image": "https://avatars.githubusercontent.com/u/142261328?v=4",
+        "amount": 1.35,
+        "is_public": true
+    },
+    {
         "login": "xjoker",
         "url": "https://github.com/xjoker",
         "name": "xJoker",
