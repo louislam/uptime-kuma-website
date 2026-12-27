@@ -603,6 +603,15 @@
         "is_public": true
     },
     {
+        "login": "dark495x",
+        "url": "https://github.com/dark495x",
+        "name": "悦咚 / Dark495",
+        "currency": "USD",
+        "image": "https://avatars.githubusercontent.com/u/28186465?u=b082e25e2ffe6d550b8f78ae0f69b920f7f937b5&v=4",
+        "amount": 5,
+        "is_public": true
+    },
+    {
         "login": "darkkhaoz",
         "url": "https://github.com/darkkhaoz",
         "name": "darkkhaoz",
