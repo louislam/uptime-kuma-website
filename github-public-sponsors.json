@@ -657,6 +657,15 @@
         "is_public": true
     },
     {
+        "login": "dedale-intelligence",
+        "url": "https://github.com/dedale-intelligence",
+        "name": "Dedale Intelligence",
+        "currency": "USD",
+        "image": "https://avatars.githubusercontent.com/u/117840906?v=4",
+        "amount": 10,
+        "is_public": true
+    },
+    {
         "login": "delta-one-net",
         "url": "https://github.com/delta-one-net",
         "name": "Delta One",
