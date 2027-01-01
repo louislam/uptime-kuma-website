@@ -279,6 +279,15 @@
         "is_public": true
     },
     {
+        "login": "axor-mst",
+        "url": "https://github.com/axor-mst",
+        "name": "axor-mst",
+        "currency": "USD",
+        "image": "https://avatars.githubusercontent.com/u/1163219?u=638a1fc8721c0d5b05ae3d24d13c1392bd46b672&v=4",
+        "amount": 5,
+        "is_public": true
+    },
+    {
         "login": "AyumuKasuga",
         "url": "https://github.com/AyumuKasuga",
         "name": "Andrei Kostakov",
@@ -3443,6 +3452,15 @@
         "name": "Sai Krishna Vinnakota",
         "currency": "USD",
         "image": "https://avatars.githubusercontent.com/u/14221153?u=ec8e2a523c5cbaf9381616c2a46825f210b73235&v=4",
+        "amount": 5,
+        "is_public": true
+    },
+    {
+        "login": "w3scout",
+        "url": "https://github.com/w3scout",
+        "name": "Darko Seleši",
+        "currency": "USD",
+        "image": "https://avatars.githubusercontent.com/u/421631?u=c428c3e9bd7525720fc4b70359e1b41d5ca2d75d&v=4",
         "amount": 5,
         "is_public": true
     },
